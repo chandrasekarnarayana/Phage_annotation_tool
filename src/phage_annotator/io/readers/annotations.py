@@ -11,9 +11,15 @@ from phage_annotator.annotation.core import Keypoint
 
 
 def detect_format(csv_path: Path) -> str:
-    """Detect CSV format (thunderstorm | legacy | other)."""
+    """Detect CSV format (thunderstorm | xy_px | legacy | other).
+
+    ``xy_px`` is the lab's sidecar format: an index column plus ``x px`` and
+    ``y px``, clicked on a centred crop of the movie (see :func:`parse_xy_px_csv`).
+    """
     df = pd.read_csv(csv_path, nrows=1, comment="#")
     cols = [c.strip().lower() for c in df.columns]
+    if "x px" in cols and "y px" in cols:
+        return "xy_px"
     if any("x [nm]" in c or "y [nm]" in c for c in cols):
         return "thunderstorm"
     if any("x [px]" in c or "y [px]" in c for c in cols):
@@ -24,6 +30,82 @@ def detect_format(csv_path: Path) -> str:
     if set(cols) == {"x", "y"} or set(cols[:2]) == {"x", "y"}:
         return "legacy"
     return "other"
+
+
+def parse_xy_px_csv(
+    csv_path: Path,
+    image_name: str,
+    label: str = "phage",
+    offset_xy: tuple[float, float] = (0.0, 0.0),
+) -> List[Keypoint]:
+    """Parse ``x px``/``y px`` sidecar CSVs into all-frames keypoints.
+
+    The clicks were made on a centred crop (600 x 600 px of the 1200 x 1200
+    movies), so callers should pass the crop offset; it can be estimated from
+    the image with :func:`phage_annotator.spotnet.data.estimate_offset`.
+    Placeholder clicks in the crop's top-left corner (e.g. ``(1, 0)`` in movies
+    without phages) are dropped.
+    """
+    df = pd.read_csv(csv_path, comment="#")
+    cols = {c.strip().lower(): c for c in df.columns}
+    xs = pd.to_numeric(df[cols["x px"]], errors="coerce").to_numpy(dtype=float)
+    ys = pd.to_numeric(df[cols["y px"]], errors="coerce").to_numpy(dtype=float)
+    ox, oy = float(offset_xy[0]), float(offset_xy[1])
+    points: List[Keypoint] = []
+    for x, y in zip(xs, ys):
+        if not (x == x and y == y):  # NaN
+            continue
+        if x < 3 and y < 3:
+            continue
+        points.append(
+            Keypoint(
+                image_id=-1, image_name=image_name, t=-1, z=-1, y=y + oy, x=x + ox, label=label,
+                image_key=image_name, source="xy_px_csv",
+                meta={"crop_offset_xy": [ox, oy], "csv_x_px": float(x), "csv_y_px": float(y)},
+            )
+        )
+    return points
+
+
+def xy_px_offset(
+    csv_path: Path,
+    image_path: Optional[Path] = None,
+    mean_image=None,
+) -> tuple[int, int, float]:
+    """Estimate the crop offset of an ``x px``/``y px`` sidecar from its image.
+
+    Uses ``mean_image`` if given, else ``image_path``, else a TIF with the same
+    stem next to the CSV. Returns ``(ox, oy, evidence)``; evidence is the median
+    spot score at the shifted clicks (aligned >> 6). Without an image, or if no
+    placement lands on spots, the centred 600 px crop convention is used
+    (evidence NaN or low).
+    """
+    import numpy as np
+
+    from phage_annotator.spotnet.data import (
+        centred_offset,
+        drop_placeholders,
+        estimate_offset,
+        implied_crop_fraction,
+        load_stack,
+        read_xy_csv,
+    )
+
+    csv_path = Path(csv_path)
+    if mean_image is None:
+        cands = [Path(image_path)] if image_path else []
+        cands += [csv_path.with_suffix(ext) for ext in (".tif", ".tiff", ".TIF")]
+        tif = next((c for c in cands if c.exists()), None)
+        if tif is not None:
+            mean_image = load_stack(tif, max_frames=20).mean(axis=0)
+    if mean_image is None:
+        return 0, 0, float("nan")
+    mean_image = np.asarray(mean_image, dtype=np.float32)
+    xy = drop_placeholders(read_xy_csv(csv_path))
+    ox, oy, score = estimate_offset(mean_image, xy) if len(xy) else (*centred_offset(mean_image.shape), float("nan"))
+    if not np.isfinite(score) or score < 6.0 or implied_crop_fraction(xy, (ox, oy), mean_image.shape) < 0.95:
+        ox, oy = centred_offset(mean_image.shape)
+    return int(ox), int(oy), float(score)
 
 
 def parse_legacy_csv(csv_path: Path, image_name: str, label: str = "phage") -> List[Keypoint]:

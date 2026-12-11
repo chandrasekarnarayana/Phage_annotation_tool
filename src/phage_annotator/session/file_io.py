@@ -20,6 +20,8 @@ from phage_annotator.io.readers.annotations import (
     detect_format,
     parse_legacy_csv,
     parse_thunderstorm_csv,
+    parse_xy_px_csv,
+    xy_px_offset,
 )
 from phage_annotator.session.signal_hub import emit_annotations_changed
 
@@ -155,6 +157,10 @@ class FileIoMixin:
                         self.session_state.images[image_id].name,
                         pixel_size_nm=effective_pixel_size_nm,
                     )
+                elif fmt == "xy_px":
+                    target = self.session_state.images[image_id]
+                    ox, oy, _evidence = xy_px_offset(path, image_path=getattr(target, "path", None))
+                    points = parse_xy_px_csv(path, target.name, offset_xy=(ox, oy))
                 elif fmt == "legacy":
                     points = parse_legacy_csv(path, self.session_state.images[image_id].name)
                 else:

@@ -182,24 +182,155 @@ def watershed_split(mask: np.ndarray) -> np.ndarray:
     return labels > 0
 
 
+_SKIMAGE_METHODS = {
+    "otsu": "threshold_otsu",
+    "yen": "threshold_yen",
+    "li": "threshold_li",
+    "triangle": "threshold_triangle",
+    "isodata": "threshold_isodata",
+    "minimum": "threshold_minimum",
+    "mean": "threshold_mean",
+}
+
+
 def _skimage_threshold_fn(name: str):
-    """Handle the skimage threshold fn helper flow."""
-    if sk_filters is None:
-        return None
-    mapping = {
-        "otsu": sk_filters.threshold_otsu,
-        "yen": sk_filters.threshold_yen,
-        "li": sk_filters.threshold_li,
-        "triangle": sk_filters.threshold_triangle,
-        "isodata": sk_filters.threshold_isodata,
-        "minimum": sk_filters.threshold_minimum,
-        "mean": sk_filters.threshold_mean,
-        "moments": sk_filters.threshold_moments,
-        "renyientropy": sk_filters.threshold_renyi_entropy,
-        "percentile": sk_filters.threshold_percentile,
-        "intermodes": sk_filters.threshold_intermodes,
+    """Return the threshold function for ``name``.
+
+    Methods are resolved lazily, one at a time: scikit-image has no Moments,
+    RenyiEntropy, Percentile or Intermodes, and building the whole table eagerly
+    (as earlier versions did) raised AttributeError for *every* method. The
+    ImageJ methods missing from scikit-image are implemented here on a 256-bin
+    histogram, following ImageJ's AutoThresholder.
+    """
+    key = str(name).lower()
+    numpy_impl = {
+        "moments": _moments_threshold,
+        "renyientropy": _renyi_entropy_threshold,
+        "percentile": _percentile_threshold,
+        "intermodes": _intermodes_threshold,
     }
-    return mapping.get(name.lower())
+    if key in numpy_impl:
+        return numpy_impl[key]
+    if sk_filters is None:
+        return _otsu_threshold if key == "otsu" else None
+    attr = _SKIMAGE_METHODS.get(key)
+    return getattr(sk_filters, attr, None) if attr else None
+
+
+def _histogram(data: np.ndarray, bins: int = 256) -> tuple[np.ndarray, np.ndarray]:
+    """256-bin histogram of finite values (ImageJ works on 8-bit histograms)."""
+    vals = np.asarray(data, dtype=np.float64).ravel()
+    vals = vals[np.isfinite(vals)]
+    if vals.size == 0:
+        return np.zeros(bins), np.linspace(0.0, 1.0, bins + 1)
+    lo, hi = float(vals.min()), float(vals.max())
+    if hi <= lo:
+        hi = lo + 1.0
+    hist, edges = np.histogram(vals, bins=bins, range=(lo, hi))
+    return hist.astype(np.float64), edges
+
+
+def _bin_value(edges: np.ndarray, idx: int) -> float:
+    """Intensity at the upper edge of histogram bin ``idx`` (pixels > value are foreground)."""
+    idx = int(np.clip(idx, 0, len(edges) - 2))
+    return float(edges[idx + 1])
+
+
+def _moments_threshold(data: np.ndarray) -> float:
+    """Tsai's moment-preserving threshold (ImageJ "Moments")."""
+    hist, edges = _histogram(data)
+    total = hist.sum()
+    if total <= 0:
+        return float("nan")
+    p = hist / total
+    i = np.arange(len(p), dtype=np.float64)
+    m1, m2, m3 = float((i * p).sum()), float((i**2 * p).sum()), float((i**3 * p).sum())
+    cd = m2 - m1 * m1
+    if cd == 0:
+        return _bin_value(edges, int(round(m1)))
+    c0 = (-m2 * m2 + m1 * m3) / cd
+    c1 = (m1 * m2 - m3) / cd
+    disc = c1 * c1 - 4.0 * c0
+    if disc < 0:
+        return _bin_value(edges, int(round(m1)))
+    z0 = 0.5 * (-c1 - np.sqrt(disc))
+    z1 = 0.5 * (-c1 + np.sqrt(disc))
+    if z1 == z0:
+        return _bin_value(edges, int(round(m1)))
+    p0 = (z1 - m1) / (z1 - z0)  # fraction of object pixels below the threshold
+    cum = np.cumsum(p)
+    idx = int(np.argmax(cum >= p0)) if np.any(cum >= p0) else len(p) - 1
+    return _bin_value(edges, idx)
+
+
+def _maximum_entropy_index(p: np.ndarray, alpha: float) -> int:
+    """Threshold index maximising the Renyi entropy of order ``alpha`` (alpha=1: Shannon)."""
+    cum = np.cumsum(p)
+    best, best_idx = -np.inf, 0
+    for t in range(len(p) - 1):
+        pb, pf = cum[t], 1.0 - cum[t]
+        if pb <= 0 or pf <= 0:
+            continue
+        b = p[: t + 1] / pb
+        f = p[t + 1 :] / pf
+        b, f = b[b > 0], f[f > 0]
+        if alpha == 1.0:
+            h = -(b * np.log(b)).sum() - (f * np.log(f)).sum()
+        else:
+            h = (np.log((b**alpha).sum()) + np.log((f**alpha).sum())) / (1.0 - alpha)
+        if h > best:
+            best, best_idx = h, t
+    return best_idx
+
+
+def _renyi_entropy_threshold(data: np.ndarray) -> float:
+    """Kapur-Sahoo-Wong Renyi entropy threshold (ImageJ "RenyiEntropy").
+
+    ImageJ combines the thresholds for alpha = 0.5, 1 and 2, weighting them by
+    their spread; the same rule is used here.
+    """
+    hist, edges = _histogram(data)
+    total = hist.sum()
+    if total <= 0:
+        return float("nan")
+    p = hist / total
+    t = sorted([_maximum_entropy_index(p, 0.5), _maximum_entropy_index(p, 1.0), _maximum_entropy_index(p, 2.0)])
+    t1, t2, t3 = t
+    beta = (1, 2, 1) if abs(t1 - t2) <= 5 and abs(t2 - t3) <= 5 else (
+        (0, 1, 3) if abs(t1 - t2) <= 5 else ((3, 1, 0) if abs(t2 - t3) <= 5 else (1, 2, 1))
+    )
+    omega = float(p[t3:].sum() - p[: t1 + 1].sum()) if t3 > t1 else 0.0
+    idx = t1 * (p[t1] + 0.25 * omega * beta[0]) + 0.25 * t2 * omega * beta[1] + t3 * (1.0 - p[: t3 + 1].sum() + 0.25 * omega * beta[2])
+    norm = (p[t1] + 0.25 * omega * beta[0]) + 0.25 * omega * beta[1] + (1.0 - p[: t3 + 1].sum() + 0.25 * omega * beta[2])
+    return _bin_value(edges, int(round(idx / norm)) if norm > 0 else t2)
+
+
+def _percentile_threshold(data: np.ndarray, fraction: float = 0.5) -> float:
+    """ImageJ "Percentile": the threshold that puts ``fraction`` of pixels in the foreground."""
+    vals = np.asarray(data, dtype=np.float64).ravel()
+    vals = vals[np.isfinite(vals)]
+    return float(np.percentile(vals, 100.0 * (1.0 - fraction))) if vals.size else float("nan")
+
+
+def _intermodes_threshold(data: np.ndarray) -> float:
+    """Prewitt-Mendelsohn intermodes (ImageJ "Intermodes").
+
+    The histogram is smoothed with a 3-point mean until it has exactly two
+    local maxima; the threshold is the midpoint of the two modes.
+    """
+    hist, edges = _histogram(data)
+    h = hist.copy()
+    for _ in range(10000):
+        peaks = [i for i in range(1, len(h) - 1) if h[i - 1] < h[i] and h[i + 1] < h[i]]
+        if len(peaks) <= 2:
+            break
+        padded = np.concatenate([[h[0]], h, [h[-1]]])
+        h = (padded[:-2] + padded[1:-1] + padded[2:]) / 3.0
+    else:
+        return float("nan")
+    if len(peaks) != 2:
+        return float("nan")
+    return _bin_value(edges, int(np.floor((peaks[0] + peaks[1]) / 2.0)))
 
 
 def _otsu_threshold(data: np.ndarray) -> float:

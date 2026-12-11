@@ -33,8 +33,15 @@ class SuggestionModelFeaturesMixin:
         stack: np.ndarray,
         y: float,
         x: float,
+        stack_mean: np.ndarray | None = None,
+        global_std: float | None = None,
     ) -> tuple[float, float, float, float]:
         """Extract enhanced features using full stack at a given (y, x) location.
+
+        ``stack_mean`` (the mean projection) and ``global_std`` (its standard
+        deviation) should be computed once per stack and passed in when this is
+        called for many candidates; computing them here for every candidate made
+        a float64 copy of the whole stack per candidate.
         
         Computes SNR and other statistics by looking at intensity across all frames
         at a single xy position, providing more robust feature estimation.
@@ -77,7 +84,8 @@ class SuggestionModelFeaturesMixin:
         peak_std = float(np.nanstd(values))
         
         # Estimate background from local neighborhood median (across stack mean)
-        stack_mean = np.nanmean(stack.astype(np.float64), axis=0)
+        if stack_mean is None:
+            stack_mean = np.nanmean(stack, axis=0, dtype=np.float64)
         r = 5
         y0, y1 = max(0, y_int - r), min(h, y_int + r + 1)
         x0, x1 = max(0, x_int - r), min(w, x_int + r + 1)
@@ -88,7 +96,9 @@ class SuggestionModelFeaturesMixin:
         else:
             baseline = float(np.nanmedian(stack_mean))
         
-        baseline_std = float(np.nanstd(stack_mean[stack_mean != baseline]))
+        if global_std is None:
+            global_std = float(np.nanstd(stack_mean))
+        baseline_std = float(global_std)
         if baseline_std < 1e-8:
             baseline_std = 1e-8
         

@@ -86,7 +86,7 @@ class SuggestionModelPredictMixin:
             return []
         
         # Compute mean projection (average across time or z)
-        mean_projection = np.nanmean(stack.astype(np.float64), axis=0)
+        mean_projection = np.nanmean(stack, axis=0, dtype=np.float64)
         
         if mean_projection.size == 0:
             return []
@@ -113,11 +113,11 @@ class SuggestionModelPredictMixin:
             return raw_candidates
         
         if refine_from_stack:
+            global_std = float(np.nanstd(mean_projection))
             for suggestion in raw_candidates:
                 amp, stack_snr, stack_contrast, stack_std = self._extract_stack_features(
-                    stack,
-                    float(suggestion.y),
-                    float(suggestion.x),
+                    stack, float(suggestion.y), float(suggestion.x),
+                    stack_mean=mean_projection, global_std=global_std,
                 )
                 suggestion.score_components["stack_amplitude"] = float(amp)
                 suggestion.score_components["stack_snr"] = float(stack_snr)

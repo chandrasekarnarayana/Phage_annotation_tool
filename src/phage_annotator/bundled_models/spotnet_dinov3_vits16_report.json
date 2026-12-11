@@ -1,0 +1,2257 @@
+{
+ "n_movies": 100,
+ "n_clicks": 3314,
+ "npy_extra": [],
+ "groups": [
+  "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM",
+  "2022-06-22/Nef0.1nM/Nef19_Rho_215pM",
+  "2022-06-27/CD16_0.1nM/C28_D488_210pM",
+  "2022-06-27/CD16_0.1nM/C28_D488_21pM",
+  "2022-06-27/CD16_0.1nM/C28_Rho_210pM",
+  "2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected",
+  "2022-06-27/CD16_0.1nM/C28_Rho_21pM",
+  "2022-06-28/CD16_0.0nM/C28_D488_210pM",
+  "2022-06-28/CD16_0.0nM/C28_Rho_210pM",
+  "2022-07-04/Nef0.1nM/0.5nM",
+  "2022-07-04/Nef0.1nM/1nM",
+  "2022-07-04/Nef0.1nM/4nM"
+ ],
+ "movies": [
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_19h39.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 87.7,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 11,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_19h42.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 79.84,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 20,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_19h44.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 88.97,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 24,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_19h45.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 80.29,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 20,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_19h52.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 81.83,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 27,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_19h53.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 61.32,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 20,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_19h55.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 83.45,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 20,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_21h00.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 54.28,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 55,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_21h57.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 41.24,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 84,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-23_09h09.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 26.47,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 129,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-23_12h21.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 20.05,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 178,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-23_19h03.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 17.59,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 152,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-24_09h48.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 18.58,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 203,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-24_09h52.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 16.38,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 215,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_215pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_17h07.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 27.65,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 120,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_215pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_215pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_17h09.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 25.51,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 127,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_215pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_215pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-22_18h21.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 9.93,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 250,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_215pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_215pM/Phage-Nef19-0nM_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-22_19h01b.csv",
+   "offset": [
+    451,
+    450
+   ],
+   "evidence": 16.43,
+   "region": [
+    451,
+    450,
+    749,
+    750
+   ],
+   "clicks": 43,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_215pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_215pM/Phage-Nef19-0nM_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-22_22h04.csv",
+   "offset": [
+    450,
+    450
+   ],
+   "evidence": 11.81,
+   "region": [
+    450,
+    450,
+    750,
+    750
+   ],
+   "clicks": 53,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_215pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_215pM/Phage-Nef19-0nM_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-23_11h20.csv",
+   "offset": [
+    450,
+    450
+   ],
+   "evidence": 10.53,
+   "region": [
+    450,
+    450,
+    750,
+    750
+   ],
+   "clicks": 57,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_215pM"
+  },
+  {
+   "csv": "training_data/2022-06-22/Nef0.1nM/Nef19_Rho_215pM/Phage-Nef19-0nM_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-23_18h57.csv",
+   "offset": [
+    451,
+    450
+   ],
+   "evidence": 8.63,
+   "region": [
+    451,
+    450,
+    749,
+    750
+   ],
+   "clicks": 69,
+   "group": "2022-06-22/Nef0.1nM/Nef19_Rho_215pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h32.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 63.15,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 16,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h33.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 55.69,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 15,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h38.csv",
+   "offset": [
+    300,
+    299
+   ],
+   "evidence": 30.54,
+   "region": [
+    300,
+    299,
+    900,
+    901
+   ],
+   "clicks": 17,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h39.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 122.54,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 4,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h40-2.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 91.79,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 6,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h40.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 83.96,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 22,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h46.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 76.38,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 21,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_14h53.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 76.31,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 20,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_15h00.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 95.64,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 19,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_15h10-2.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 91.66,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 21,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_15h23-2.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 76.5,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 19,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_15h45.csv",
+   "offset": [
+    300,
+    301
+   ],
+   "evidence": 87.65,
+   "region": [
+    300,
+    301,
+    900,
+    899
+   ],
+   "clicks": 11,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_15h46.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 79.68,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 23,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_15h59.csv",
+   "offset": [
+    301,
+    300
+   ],
+   "evidence": 90.95,
+   "region": [
+    301,
+    300,
+    899,
+    900
+   ],
+   "clicks": 19,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_16h00.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 77.02,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 15,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_16h39.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 70.0,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 19,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h13.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 53.15,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 23,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_18h02.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 64.65,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 23,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_18h50.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 53.78,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 26,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_20h28.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 47.88,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 42,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_09h11.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 44.65,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 83,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_10h03.csv",
+   "offset": [
+    300,
+    301
+   ],
+   "evidence": 38.87,
+   "region": [
+    300,
+    301,
+    900,
+    899
+   ],
+   "clicks": 65,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_14h07.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 38.1,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 76,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_20h12.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 38.71,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 49,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_10h45.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 34.78,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 60,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h31.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 146.79,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h46-2.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 204.78,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 5,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h46.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 43.43,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h47.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 208.86,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_18h12-2.csv",
+   "offset": [
+    301,
+    300
+   ],
+   "evidence": 261.12,
+   "region": [
+    301,
+    300,
+    899,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_18h12.csv",
+   "offset": [
+    301,
+    301
+   ],
+   "evidence": 152.48,
+   "region": [
+    301,
+    301,
+    899,
+    899
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_18h13.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 211.65,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_20h46.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 191.84,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 8,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_20h47-2.csv",
+   "offset": [
+    300,
+    301
+   ],
+   "evidence": 129.52,
+   "region": [
+    300,
+    301,
+    900,
+    899
+   ],
+   "clicks": 4,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_20h47.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 73.42,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 9,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_09h02.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 101.67,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_09h03.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 178.35,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_09h04.csv",
+   "offset": [
+    300,
+    301
+   ],
+   "evidence": 213.93,
+   "region": [
+    300,
+    301,
+    900,
+    899
+   ],
+   "clicks": 4,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_10h00.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 169.76,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 5,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_10h01.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 175.07,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 12,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_10h02.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 167.57,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_14h05.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 148.71,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_14h06.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 149.06,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 7,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_20h08.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 139.46,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 10,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_20h09.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 139.82,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 8,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_20h10.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 159.95,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 6,
+   "group": "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected/ill_coorected_selected_Phage-C28_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-27_15h35.csv",
+   "offset": [
+    0,
+    0
+   ],
+   "evidence": 7.61,
+   "region": [
+    0,
+    0,
+    600,
+    600
+   ],
+   "clicks": 28,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected/ill_coorected_selected_Phage-C28_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-27_15h38.csv",
+   "offset": [
+    1,
+    1
+   ],
+   "evidence": 6.55,
+   "region": [
+    1,
+    1,
+    599,
+    599
+   ],
+   "clicks": 23,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected/ill_coorected_selected_Phage-C28_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-27_16h02.csv",
+   "offset": [
+    0,
+    0
+   ],
+   "evidence": 8.08,
+   "region": [
+    0,
+    0,
+    600,
+    600
+   ],
+   "clicks": 6,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-28_09h47.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 7.37,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 110,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_60dg_Quatra_561nm-30%_200ms_2022-06-28_13h50.csv",
+   "offset": [
+    300,
+    301
+   ],
+   "evidence": 7.91,
+   "region": [
+    300,
+    301,
+    900,
+    899
+   ],
+   "clicks": 29,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_17h21.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 36.21,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 7,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_17h26.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 25.85,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 6,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_17h40.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 27.82,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 4,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_17h41.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 22.78,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 5,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_17h49.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 31.26,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 6,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_18h14.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 24.44,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 5,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_18h57.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 18.25,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 8,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_19h00.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 26.75,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_20h41.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 20.09,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 7,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_08h51.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 15.7,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 25,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_09h51.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 14.0,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 28,
+   "group": "2022-06-27/CD16_0.1nM/C28_Rho_21pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h00.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 103.3,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 15,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h01.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 149.36,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h07.csv",
+   "offset": [
+    301,
+    298
+   ],
+   "evidence": 161.04,
+   "region": [
+    301,
+    298,
+    899,
+    902
+   ],
+   "clicks": 3,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h16.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 77.3,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 4,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h28-2.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 127.63,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 3,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h28.csv",
+   "offset": [
+    301,
+    299
+   ],
+   "evidence": 118.13,
+   "region": [
+    301,
+    299,
+    899,
+    901
+   ],
+   "clicks": 4,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h29.csv",
+   "offset": [
+    300,
+    302
+   ],
+   "evidence": 102.62,
+   "region": [
+    300,
+    302,
+    900,
+    898
+   ],
+   "clicks": 6,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h52.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 100.48,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 8,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_21h01.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 44.37,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 7,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_11h18.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 38.9,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 10,
+   "group": "2022-06-28/CD16_0.0nM/C28_D488_210pM"
+  },
+  {
+   "csv": "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h45.csv",
+   "offset": [
+    300,
+    300
+   ],
+   "evidence": 10.03,
+   "region": [
+    300,
+    300,
+    900,
+    900
+   ],
+   "clicks": 4,
+   "group": "2022-06-28/CD16_0.0nM/C28_Rho_210pM"
+  },
+  {
+   "csv": "training_data/2022-07-04/Nef0.1nM/0.5nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h18_rinsed.csv",
+   "offset": [
+    500,
+    501
+   ],
+   "evidence": 17.51,
+   "region": [
+    500,
+    501,
+    700,
+    699
+   ],
+   "clicks": 27,
+   "group": "2022-07-04/Nef0.1nM/0.5nM"
+  },
+  {
+   "csv": "training_data/2022-07-04/Nef0.1nM/0.5nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h20_rinsed.csv",
+   "offset": [
+    550,
+    550
+   ],
+   "evidence": 20.26,
+   "region": [
+    550,
+    550,
+    650,
+    650
+   ],
+   "clicks": 23,
+   "group": "2022-07-04/Nef0.1nM/0.5nM"
+  },
+  {
+   "csv": "training_data/2022-07-04/Nef0.1nM/1nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h11_rinsed.csv",
+   "offset": [
+    499,
+    501
+   ],
+   "evidence": 9.01,
+   "region": [
+    499,
+    501,
+    701,
+    699
+   ],
+   "clicks": 58,
+   "group": "2022-07-04/Nef0.1nM/1nM"
+  },
+  {
+   "csv": "training_data/2022-07-04/Nef0.1nM/1nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h12_rinsed.csv",
+   "offset": [
+    550,
+    549
+   ],
+   "evidence": 11.79,
+   "region": [
+    550,
+    549,
+    650,
+    651
+   ],
+   "clicks": 46,
+   "group": "2022-07-04/Nef0.1nM/1nM"
+  },
+  {
+   "csv": "training_data/2022-07-04/Nef0.1nM/1nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h15_rinsed.csv",
+   "offset": [
+    549,
+    549
+   ],
+   "evidence": 11.85,
+   "region": [
+    549,
+    549,
+    651,
+    651
+   ],
+   "clicks": 37,
+   "group": "2022-07-04/Nef0.1nM/1nM"
+  },
+  {
+   "csv": "training_data/2022-07-04/Nef0.1nM/4nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_18h57_rinsed.csv",
+   "offset": [
+    550,
+    550
+   ],
+   "evidence": 7.08,
+   "region": [
+    550,
+    550,
+    650,
+    650
+   ],
+   "clicks": 57,
+   "group": "2022-07-04/Nef0.1nM/4nM"
+  }
+ ],
+ "skipped": [
+  [
+   "training_data/2022-06-23/Nef0.0nM/Nef19_Rho_21.5pM/Phage-Nef19-0nM_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-23_17h15.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-15%_200ms_2022-06-27_16h50.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h10.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h11-2.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h11.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h31-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_17h33.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_19h02-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_19h02.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-27_19h03.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_14h03.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_11h13-2.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_200nm_Quatra_561nm-30%_200ms_2022-06-27_15h35.csv",
+   "clicks not aligned to spots (evidence 13.0, 80% inside implied crop)"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_200nm_Quatra_561nm-30%_200ms_2022-06-27_16h02.csv",
+   "clicks not aligned to spots (evidence 11.7, 53% inside implied crop)"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_200nm_Quatra_561nm-30%_200ms_2022-06-27_16h37.csv",
+   "clicks not aligned to spots (evidence 9.0, 61% inside implied crop)"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_200nm_Quatra_561nm-30%_200ms_2022-06-27_17h16.csv",
+   "clicks not aligned to spots (evidence 8.6, 54% inside implied crop)"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_200nm_Quatra_561nm-30%_200ms_2022-06-27_20h34.csv",
+   "clicks not aligned to spots (evidence 7.0, 55% inside implied crop)"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_200nm_Quatra_561nm-30%_200ms_2022-06-28_08h43.csv",
+   "clicks not aligned to spots (evidence 6.5, 49% inside implied crop)"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_17h24.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-27/CD16_0.1nM/C28_Rho_21pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-27_17h37.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h01-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h07-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h08.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h15.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_210pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h16-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h57.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h58-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_15h58.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h01-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h01.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h02.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h16-2.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h16.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h17.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h29.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h30.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h31.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h46.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h47-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_16h47.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_17h12.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_17h13-2.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_17h13.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_17h44.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_17h45.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_17h46.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_18h15.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_18h16.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_18h17.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_19h15.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_19h16-2.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_19h16.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_20h34.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_20h35.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-28_20h37.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_12h06.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_12h07.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_12h08.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_15h32-2.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_15h32.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_15h33.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_19h09-2.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_19h09.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_19h11.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_19h12.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_D488_21pM/Phage-C28_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-06-29_19h13.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h20.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h22.csv",
+   "2 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h25.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h30.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h32.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h35.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h47.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_15h49.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_16h03.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_19h32.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_20h55.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-28_20h57.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-29_11h24.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-29_11h26.csv",
+   "0 clicks"
+  ],
+  [
+   "training_data/2022-06-28/CD16_0.0nM/C28_Rho_210pM/Phage-C28_Rho_100x_1,6x_100nm_Quatra_561nm-30%_200ms_2022-06-29_11h29.csv",
+   "1 clicks"
+  ],
+  [
+   "training_data/2022-07-04/Nef0.1nM/0.05nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h28_rinsed.csv",
+   "clicks not aligned to spots (evidence 31.9, 94% inside implied crop)"
+  ],
+  [
+   "training_data/2022-07-04/Nef0.1nM/0.05nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h30_rinsed.csv",
+   "clicks not aligned to spots (evidence 26.3, 94% inside implied crop)"
+  ],
+  [
+   "training_data/2022-07-04/Nef0.1nM/0.1nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h23_rinsed.csv",
+   "clicks not aligned to spots (evidence 32.0, 93% inside implied crop)"
+  ],
+  [
+   "training_data/2022-07-04/Nef0.1nM/0.1nM/Phage-Nef19-_D488_100x_1,6x_100nm_Quatra_488nm-30%_200ms_2022-07-07_19h24_rinsed.csv",
+   "clicks not aligned to spots (evidence 31.6, 0% inside implied crop)"
+  ]
+ ],
+ "config": {
+  "backbone": "vit_small_patch16_dinov3.lvd1689m",
+  "upsample": 4,
+  "tile_px": 128,
+  "overlap_px": 16,
+  "zmax": 25.0,
+  "sigma": 1.5,
+  "candidate_z": 2.5,
+  "min_distance": 3,
+  "border_px": 3,
+  "use_dino": true,
+  "dino_norm": "image"
+ },
+ "match_radius_px": 3.0,
+ "cross_validation": {
+  "summary": {
+   "rule_based": {
+    "precision": 0.10594252313687287,
+    "recall": 0.5250452625226313,
+    "f1": 0.17630965650015198,
+    "tp": 1740,
+    "fp": 14684,
+    "fn": 1574,
+    "count_mae": 149.62,
+    "count_rel_err": 15.789097984852829,
+    "count_r": 0.2966429446030136,
+    "movies": 100
+   },
+   "mlp_handcrafted": {
+    "precision": 0.5536980749746707,
+    "recall": 0.659625829812915,
+    "f1": 0.6020380060589369,
+    "tp": 2186,
+    "fp": 1762,
+    "fn": 1128,
+    "count_mae": 17.8,
+    "count_rel_err": 1.203438708477191,
+    "count_r": 0.8264339151923616,
+    "movies": 100
+   },
+   "dinov3_mlp": {
+    "precision": 0.6472800925925926,
+    "recall": 0.6750150875075438,
+    "f1": 0.6608567208271787,
+    "tp": 2237,
+    "fp": 1219,
+    "fn": 1077,
+    "count_mae": 13.14,
+    "count_rel_err": 0.656870706129937,
+    "count_r": 0.8756124957582339,
+    "movies": 100
+   }
+  },
+  "folds": [
+   {
+    "fold": 0,
+    "test_groups": [
+     "2022-06-27/CD16_0.1nM/C28_Rho_21pM",
+     "2022-06-27/CD16_0.1nM/C28_Rho_210pM/Output/Output_ill_corrected",
+     "2022-07-04/Nef0.1nM/1nM",
+     "2022-06-28/CD16_0.0nM/C28_Rho_210pM"
+    ],
+    "n_test_movies": 18,
+    "rule_threshold": 0.8012403306409942,
+    "mlp_handcrafted_threshold": 0.9282784582502297,
+    "dinov3_mlp_threshold": 0.952022640321123,
+    "rule_based": {
+     "precision": 0.01854808991524383,
+     "recall": 0.4934640522875817,
+     "f1": 0.0357523381082041,
+     "tp": 151,
+     "fp": 7990,
+     "fn": 155,
+     "count_mae": 441.05555555555554,
+     "count_rel_err": 74.72613615275158,
+     "count_r": -0.5704797110976904,
+     "movies": 18
+    },
+    "mlp_handcrafted": {
+     "precision": 0.1729518855656697,
+     "recall": 0.434640522875817,
+     "f1": 0.24744186046511626,
+     "tp": 133,
+     "fp": 636,
+     "fn": 173,
+     "count_mae": 36.5,
+     "count_rel_err": 4.692295871047745,
+     "count_r": 0.08236162034187544,
+     "movies": 18
+    },
+    "dinov3_mlp": {
+     "precision": 0.2911694510739857,
+     "recall": 0.39869281045751637,
+     "f1": 0.33655172413793105,
+     "tp": 122,
+     "fp": 297,
+     "fn": 184,
+     "count_mae": 20.61111111111111,
+     "count_rel_err": 1.9580181300383697,
+     "count_r": 0.2560715294003351,
+     "movies": 18
+    }
+   },
+   {
+    "fold": 1,
+    "test_groups": [
+     "2022-06-27/CD16_0.1nM/C28_D488_21pM"
+    ],
+    "n_test_movies": 21,
+    "rule_threshold": 0.8077503622536684,
+    "mlp_handcrafted_threshold": 0.949973841468296,
+    "dinov3_mlp_threshold": 0.901977117492928,
+    "rule_based": {
+     "precision": 0.06451612903225806,
+     "recall": 0.16666666666666666,
+     "f1": 0.09302325581395349,
+     "tp": 18,
+     "fp": 261,
+     "fn": 90,
+     "count_mae": 8.523809523809524,
+     "count_rel_err": 2.3647203325774755,
+     "count_r": 0.04074927476816174,
+     "movies": 21
+    },
+    "mlp_handcrafted": {
+     "precision": 0.6403508771929824,
+     "recall": 0.6759259259259259,
+     "f1": 0.6576576576576576,
+     "tp": 73,
+     "fp": 41,
+     "fn": 35,
+     "count_mae": 1.619047619047619,
+     "count_rel_err": 0.3650037792894936,
+     "count_r": 0.8135339195003177,
+     "movies": 21
+    },
+    "dinov3_mlp": {
+     "precision": 0.6198347107438017,
+     "recall": 0.6944444444444444,
+     "f1": 0.6550218340611353,
+     "tp": 75,
+     "fp": 46,
+     "fn": 33,
+     "count_mae": 1.9523809523809523,
+     "count_rel_err": 0.4261715797430083,
+     "count_r": 0.7936841621161626,
+     "movies": 21
+    }
+   },
+   {
+    "fold": 2,
+    "test_groups": [
+     "2022-06-28/CD16_0.0nM/C28_D488_210pM",
+     "2022-06-22/Nef0.1nM/Nef19_Rho_215pM",
+     "2022-07-04/Nef0.1nM/4nM"
+    ],
+    "n_test_movies": 18,
+    "rule_threshold": 0.8383096203762084,
+    "mlp_handcrafted_threshold": 0.9412608908121318,
+    "dinov3_mlp_threshold": 0.9258257408561427,
+    "rule_based": {
+     "precision": 0.3392857142857143,
+     "recall": 0.3396901072705602,
+     "f1": 0.3394877903513997,
+     "tp": 285,
+     "fp": 555,
+     "fn": 554,
+     "count_mae": 29.833333333333332,
+     "count_rel_err": 0.802591379229848,
+     "count_r": 0.8618153760073755,
+     "movies": 18
+    },
+    "mlp_handcrafted": {
+     "precision": 0.6317606444188723,
+     "recall": 0.6543504171632897,
+     "f1": 0.6428571428571428,
+     "tp": 549,
+     "fp": 320,
+     "fn": 290,
+     "count_mae": 16.11111111111111,
+     "count_rel_err": 0.43796128264900586,
+     "count_r": 0.9085069951242746,
+     "movies": 18
+    },
+    "dinov3_mlp": {
+     "precision": 0.6823204419889503,
+     "recall": 0.5887961859356377,
+     "f1": 0.6321177223288548,
+     "tp": 494,
+     "fp": 230,
+     "fn": 345,
+     "count_mae": 14.61111111111111,
+     "count_rel_err": 0.32930236935311175,
+     "count_r": 0.8970545498076226,
+     "movies": 18
+    }
+   },
+   {
+    "fold": 3,
+    "test_groups": [
+     "2022-06-27/CD16_0.1nM/C28_D488_210pM"
+    ],
+    "n_test_movies": 25,
+    "rule_threshold": 0.8366455042631784,
+    "mlp_handcrafted_threshold": 0.9328396570838281,
+    "dinov3_mlp_threshold": 0.9034057859224313,
+    "rule_based": {
+     "precision": 0.5468164794007491,
+     "recall": 0.20448179271708683,
+     "f1": 0.2976554536187564,
+     "tp": 146,
+     "fp": 121,
+     "fn": 568,
+     "count_mae": 19.16,
+     "count_rel_err": 0.6699266336705427,
+     "count_r": 0.4984144596027347,
+     "movies": 25
+    },
+    "mlp_handcrafted": {
+     "precision": 0.688212927756654,
+     "recall": 0.7605042016806722,
+     "f1": 0.7225548902195609,
+     "tp": 543,
+     "fp": 246,
+     "fn": 171,
+     "count_mae": 6.6,
+     "count_rel_err": 0.2912795844010487,
+     "count_r": 0.9562307418862226,
+     "movies": 25
+    },
+    "dinov3_mlp": {
+     "precision": 0.6864728192161821,
+     "recall": 0.7605042016806722,
+     "f1": 0.7215946843853821,
+     "tp": 543,
+     "fp": 248,
+     "fn": 171,
+     "count_mae": 7.4,
+     "count_rel_err": 0.31314681261238064,
+     "count_r": 0.9077891332879678,
+     "movies": 25
+    }
+   },
+   {
+    "fold": 4,
+    "test_groups": [
+     "2022-06-22/Nef0.1nM/Nef19_Rho_21.5pM",
+     "2022-06-27/CD16_0.1nM/C28_Rho_210pM",
+     "2022-07-04/Nef0.1nM/0.5nM"
+    ],
+    "n_test_movies": 18,
+    "rule_threshold": 0.7321896501815499,
+    "mlp_handcrafted_threshold": 0.9547385123986116,
+    "dinov3_mlp_threshold": 0.9430551314084377,
+    "rule_based": {
+     "precision": 0.1652892561983471,
+     "recall": 0.8463251670378619,
+     "f1": 0.27656477438136823,
+     "tp": 1140,
+     "fp": 5757,
+     "fn": 207,
+     "count_mae": 323.77777777777777,
+     "count_rel_err": 8.499189449095915,
+     "count_r": 0.5878010066328261,
+     "movies": 18
+    },
+    "mlp_handcrafted": {
+     "precision": 0.6311300639658849,
+     "recall": 0.6592427616926503,
+     "f1": 0.644880174291939,
+     "tp": 888,
+     "fp": 519,
+     "fn": 459,
+     "count_mae": 35.22222222222222,
+     "count_rel_err": 0.7251207281151111,
+     "count_r": 0.7999838422093635,
+     "movies": 18
+    },
+    "dinov3_mlp": {
+     "precision": 0.7159172019985724,
+     "recall": 0.7446176688938382,
+     "f1": 0.7299854439592431,
+     "tp": 1003,
+     "fp": 398,
+     "fn": 344,
+     "count_mae": 25.22222222222222,
+     "count_rel_err": 0.4298348963352416,
+     "count_r": 0.8800271671128347,
+     "movies": 18
+    }
+   }
+  ],
+  "candidate_recall": 0.9616777308388654
+ }
+}

@@ -6,6 +6,7 @@ small and file sizes manageable.
 
 from __future__ import annotations
 
+import os
 import threading
 from collections import deque
 from typing import Deque, Dict, List, Optional, Sequence, Tuple
@@ -148,6 +149,17 @@ def init_feature_runtime_state(owner) -> None:
     from phage_annotator.analysis.suggestion_model import LocalPeakSuggestionModel
 
     owner._suggestion_model = LocalPeakSuggestionModel()
+    _spotnet = os.environ.get("PHAGE_SPOTNET_MODEL", "").strip()
+    if _spotnet and os.path.isfile(_spotnet):
+        # Opt-in learned detector (DINOv3 features + MLP); same predict() interface.
+        try:
+            from phage_annotator.spotnet.predictor import DinoMLPSuggestionModel
+
+            owner._suggestion_model = DinoMLPSuggestionModel.from_file(_spotnet)
+        except Exception as exc:  # keep the rule-based model if torch/timm/the file are unavailable
+            import logging
+
+            logging.getLogger(__name__).warning("Could not load SpotNet model %s: %s", _spotnet, exc)
     if bool(owner.controller.feature_enabled("interactive_learning_experimental", False)):
         from phage_annotator.analysis.interactive_learning import InteractiveLearningModel
 

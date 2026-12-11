@@ -1,0 +1,103 @@
+name: napari-phage-annotator
+display_name: Phage Annotator
+visibility: public
+categories: ["Annotation", "Segmentation", "Acquisition", "Utilities"]
+contributions:
+  commands:
+    - id: napari-phage-annotator.simple
+      python_name: napari_phage_annotator.widgets:SimpleAnnotatorWidget
+      title: Simple mode
+    - id: napari-phage-annotator.workbench
+      python_name: napari_phage_annotator.widgets:WorkbenchWidget
+      title: Phage Annotator (all panels)
+    - id: napari-phage-annotator.project
+      python_name: napari_phage_annotator.widgets:ProjectWidget
+      title: Project & I/O
+    - id: napari-phage-annotator.annotate
+      python_name: napari_phage_annotator.widgets:AnnotateWidget
+      title: Annotate
+    - id: napari-phage-annotator.assist
+      python_name: napari_phage_annotator.widgets:AssistWidget
+      title: Assist & Review Queue
+    - id: napari-phage-annotator.review
+      python_name: napari_phage_annotator.widgets:ReviewWidget
+      title: Review
+    - id: napari-phage-annotator.qc
+      python_name: napari_phage_annotator.widgets:QCWidget
+      title: Quality Control
+    - id: napari-phage-annotator.roi
+      python_name: napari_phage_annotator.widgets:RoiWidget
+      title: ROI & Measure
+    - id: napari-phage-annotator.threshold
+      python_name: napari_phage_annotator.widgets:ThresholdWidget
+      title: Threshold & Particles
+    - id: napari-phage-annotator.view
+      python_name: napari_phage_annotator.widgets:ViewWidget
+      title: View & Projections
+    - id: napari-phage-annotator.smlm
+      python_name: napari_phage_annotator.widgets:SmlmWidget
+      title: SMLM (ThunderSTORM)
+    - id: napari-phage-annotator.deepstorm
+      python_name: napari_phage_annotator.widgets:DeepStormWidget
+      title: Deep-STORM
+    - id: napari-phage-annotator.density
+      python_name: napari_phage_annotator.widgets:DensityWidget
+      title: Density
+    - id: napari-phage-annotator.kinetics
+      python_name: napari_phage_annotator.widgets:KineticsWidget
+      title: Kinetics (U-Net counts over folders)
+    - id: napari-phage-annotator.sheet_roi
+      python_name: napari_phage_annotator.widgets:SheetRoiWidget
+      title: Sheet ROI counts & kinetics
+    - id: napari-phage-annotator.get_tiff_reader
+      python_name: napari_phage_annotator._reader:get_tiff_reader
+      title: Open TIFF with Phage Annotator axis handling
+    - id: napari-phage-annotator.get_project_reader
+      python_name: napari_phage_annotator._reader:get_project_reader
+      title: Open Phage Annotator project
+    - id: napari-phage-annotator.get_annotation_reader
+      python_name: napari_phage_annotator._reader:get_annotation_reader
+      title: Open Phage Annotator annotations
+    - id: napari-phage-annotator.write_points_csv
+      python_name: napari_phage_annotator._writer:write_points_csv
+      title: Save annotations as Phage CSV
+    - id: napari-phage-annotator.write_points_json
+      python_name: napari_phage_annotator._writer:write_points_json
+      title: Save annotations as Phage JSON
+    - id: napari-phage-annotator.sample_timelapse
+      python_name: napari_phage_annotator._sample_data:make_phage_timelapse
+      title: Phage time-lapse (synthetic)
+    - id: napari-phage-annotator.sample_smlm
+      python_name: napari_phage_annotator._sample_data:make_smlm_blinking
+      title: SMLM blinking movie (synthetic)
+  readers:
+    - command: napari-phage-annotator.get_project_reader
+      filename_patterns: ["*.phageproj"]
+      accepts_directories: false
+    - command: napari-phage-annotator.get_tiff_reader
+      filename_patterns: ["*.tif", "*.tiff"]
+      accepts_directories: false
+    - command: napari-phage-annotator.get_annotation_reader
+      filename_patterns: ["*.csv", "*.json"]
+      accepts_directories: false
+  writers:
+    - command: napari-phage-annotator.write_points_csv
+      layer_types: ["points"]
+      filename_extensions: [".csv"]
+      display_name: Phage annotations (CSV)
+    - command: napari-phage-annotator.write_points_json
+      layer_types: ["points"]
+      filename_extensions: [".json"]
+      display_name: Phage annotations (JSON)
+  widgets:
+    - command: napari-phage-annotator.simple
+      display_name: Simple mode
+    - command: napari-phage-annotator.workbench
+      display_name: Advanced workbench (all panels)
+  sample_data:
+    - key: phage_timelapse
+      display_name: Phage time-lapse (synthetic)
+      command: napari-phage-annotator.sample_timelapse
+    - key: smlm_blinking
+      display_name: SMLM blinking movie (synthetic)
+      command: napari-phage-annotator.sample_smlm

@@ -5,9 +5,25 @@ Phage Annotator is a Qt + Matplotlib microscopy annotation IDE for 2D/3D/time TI
 ## Clone
 
 ```bash
-git clone https://github.com/<your-org-or-user>/phage-annotator.git
-cd phage-annotator
+git clone https://github.com/chandrasekarnarayana/Phage_annotation_tool.git
+cd Phage_annotation_tool
 ```
+
+## napari plugin
+
+The repository includes a napari plugin for simple-mode annotation and an
+advanced workbench. Install the core and plugin from the repository root in
+the same Python environment:
+
+```bash
+python -m pip install -e .
+python -m pip install -e napari-phage-annotator
+```
+
+See the [plugin README](napari-phage-annotator/README.md) for Windows and
+Linux setup, optional machine-learning dependencies, workflows, and tests.
+The [feature audit](napari-phage-annotator/FEATURE_AUDIT.md) documents plugin
+coverage and known gaps.
 
 ## Run with Docker (recommended — isolated, no system changes)
 

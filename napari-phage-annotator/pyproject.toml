@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "napari-phage-annotator"
+version = "0.2.0"
+description = "napari plugin port of Phage Annotator: keypoint annotation, assisted review, QC, SMLM and density tools"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Chandrasekar Subramani Narayana" }]
+license = { text = "See LICENSE in the parent repository" }
+classifiers = [
+  "Framework :: napari",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+  "napari>=0.5",
+  "npe2>=0.7",
+  "qtpy",
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-image",
+  "tifffile",
+  "matplotlib",
+  # The headless core of the original application (install it from ../ with `pip install -e ..`).
+  "phage-annotator>=1.1.1",
+]
+
+[project.optional-dependencies]
+ml = ["torch>=2.0", "onnxruntime>=1.17", "timm>=1.0.20"]
+fiji = ["pyimagej>=1.5", "jpype1>=1.5"]
+testing = ["pytest", "pytest-qt", "pyqt5"]
+
+[project.entry-points."napari.manifest"]
+napari-phage-annotator = "napari_phage_annotator:napari.yaml"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+napari_phage_annotator = ["napari.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "phage-annotator"
-version = "1.1.0"
+version = "1.1.1"
 description = "General keypoint annotation GUI for 2D/3D/time microscopy, with a phage preset"
 authors = [
   { name = "Chandrasekar Subramani Narayana" }
@@ -32,6 +32,11 @@ phage-annotator-smlm-parity = "phage_annotator.smlm.parity_cli:main"
 phage-annotator-smlm-preflight = "phage_annotator.smlm.preflight_cli:main"
 phage-annotator-smlm-run-demo = "phage_annotator.smlm.demo_cli:main"
 phage-annotator-fiji-plugin-tool = "phage_annotator.smlm.external_plugins_cli:main"
+phage-annotator-train-spotnet = "phage_annotator.spotnet.train:main"
+phage-annotator-spotnet-count = "phage_annotator.spotnet.count:main"
+phage-annotator-train-unet = "phage_annotator.unet.train:main"
+phage-annotator-kinetics = "phage_annotator.analysis.binding_kinetics:main"
+phage-roi-pipeline = "phage_annotator.roi_pipeline.__main__:main"
 
 [project.optional-dependencies]
 dev = [
@@ -47,6 +52,9 @@ docs = [
   "pydata-sphinx-theme>=0.15",
   "sphinx-copybutton>=0.5",
 ]
+roi = [
+  "openpyxl>=3.1",
+]
 cache = [
   "zstandard>=0.22",
 ]
@@ -61,6 +69,10 @@ ml = [
 ml-gpu = [
   "torch>=2.0",
   "onnxruntime-gpu>=1.17",
+]
+spotnet = [
+  "torch>=2.0",
+  "timm>=1.0.20",
 ]
 
 [tool.pytest.ini_options]
@@ -86,3 +98,6 @@ exclude_lines = [
   "if TYPE_CHECKING:",
   "raise NotImplementedError",
 ]
+
+[tool.setuptools.package-data]
+phage_annotator = ["bundled_models/*.pt", "bundled_models/*.json"]
