@@ -15,6 +15,7 @@ build/
 dist/
 *.egg-info/
 pip-wheel-metadata/
+/docs/_build/
 
 # Test/coverage outputs
 .coverage
