@@ -6,7 +6,7 @@
    precision (Thompson et al. 2002) and blinking statistics (needed for SMLM / SOFI).
 4. Is intensity useful? raw ROI mean intensity vs calibrated density.
 
-    python -m phage_annotator.roi_pipeline extras SHEET.csv --root "D:/Latest jim/Jim" --work WORK --out OUT
+    python -m phage_annotator.roi_pipeline extras SHEET.csv --root "D:/path/to/raw_data" --work WORK --out OUT
 """
 
 from __future__ import annotations

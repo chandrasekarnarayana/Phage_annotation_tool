@@ -4,7 +4,7 @@ For each row: offset subtraction, photobleaching fit/correction in the ROI, 2-D 
 spots over the whole field (with photometry, for the single-phage calibration), ROI statistics and the thesis
 U-Net density count inside the ROI. Results go to ``<work>/measure/<row>.npz`` (resumable).
 
-    python -m phage_annotator.roi_pipeline measure SHEET.csv --root "D:/Latest jim/Jim" --work WORKDIR [--workers 2]
+    python -m phage_annotator.roi_pipeline measure SHEET.csv --root "D:/path/to/raw_data" --work WORKDIR [--workers 2]
 """
 
 from __future__ import annotations
