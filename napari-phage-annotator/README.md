@@ -9,6 +9,19 @@ The plugin is a thin UI layer. All analysis runs through the existing
 standalone Qt app. See [FEATURE_AUDIT.md](FEATURE_AUDIT.md) for the full
 feature-by-feature parity matrix and the list of gaps.
 
+## Screenshots
+
+| Installation verified (Windows) | Plugin menu in napari |
+| --- | --- |
+| ![Verified plugin installation](docs/screenshots/01_installation_verified.png) | ![Phage Annotator in the napari Plugins menu](docs/screenshots/02_plugins_menu.png) |
+
+**Simple mode: confirm the region of interest (ROI)**
+
+![Drawing and confirming an ROI in Phage Annotator](docs/screenshots/03_roi_confirmation.png)
+
+The ROI screenshot uses a local demonstration image; microscopy source files
+are not included in this repository.
+
 ## Install
 
 ### From the source repository
