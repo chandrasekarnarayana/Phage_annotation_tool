@@ -300,10 +300,17 @@ See [docs/user_guide/overview.md](docs/user_guide/overview.md) for a narrative w
 
 ## Production Validation Commands
 
+Run these commands after activating the `.venv-phage` environment created in
+the native installation instructions above:
+
 ```bash
-.venv-phage/bin/python -m pytest -q
-QT_QPA_PLATFORM=offscreen .venv-phage/bin/python -m pytest -m gui --run-gui
+python -m pytest -q
+python -m pytest -m gui --run-gui
 ```
+
+For headless GUI testing on Linux, set `QT_QPA_PLATFORM=offscreen` before the
+second command. On Windows PowerShell, use
+`$env:QT_QPA_PLATFORM = "offscreen"`.
 
 ## Documentation
 

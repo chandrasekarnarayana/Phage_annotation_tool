@@ -17,7 +17,7 @@ os.environ.setdefault("MPLCONFIGDIR", str(DOCS_ROOT / "_build" / "matplotlib"))
 project = "Phage Annotator"
 author = "Chandrasekar Subramani Narayana"
 copyright = f"{datetime.now().year}, {author}"
-release = "1.0.1"
+release = "1.1.1"
 version = release
 
 extensions = [

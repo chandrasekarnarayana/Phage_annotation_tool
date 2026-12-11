@@ -115,7 +115,7 @@ def download_with_progress(
     Raises ``OSError`` or ``urllib.error.URLError`` on network failure.
     """
     dest_path.parent.mkdir(parents=True, exist_ok=True)
-    req = Request(url, headers={"User-Agent": "phage-annotator/1.1.0"})
+    req = Request(url, headers={"User-Agent": "phage-annotator/1.1.1"})
     with urlopen(req, timeout=timeout) as resp:
         total = int(resp.headers.get("Content-Length", -1))
         done = 0
