@@ -229,20 +229,15 @@ jobs:
         env:
           QT_QPA_PLATFORM: offscreen
           MPLBACKEND: Agg
-        run: >
-          xvfb-run -a python -m pytest --run-gui
-          tests/integration/gui/test_ui_wiring.py
-          -k "advanced_analysis_toggle_syncs_visibility_and_menu_state or
-              command_palette_weighting_usage_and_mode_boost or
-              assist_expert_preset_expected_visibility_set or
-              open_training_controls_routes_to_preferences or
-              layout_preset_action_fires_once or
-              overlay_toggle_action_fires_once or
-              reset_layout_action_fires_once or
-              smlm_preflight_fixit_card_wiring or
-              smlm_plugin_dropdown_hides_internal_profiles"
-          --junitxml=artifacts/junit-gui-ux-state.xml
-          --log-file=artifacts/pytest-gui-ux-state.log
+        run: |
+          xvfb-run -a python -m pytest --run-gui \
+            tests/integration/gui/test_ui_wiring_split1.py \
+            tests/integration/gui/test_ui_wiring_split2.py \
+            tests/integration/gui/test_ui_wiring_split6.py \
+            tests/integration/gui/test_ui_wiring_split7.py \
+            -k "advanced_analysis_toggle_syncs_visibility_and_menu_state or command_palette_weighting_usage_and_mode_boost or assist_expert_preset_expected_visibility_set or open_training_controls_routes_to_preferences or layout_preset_action_fires_once or overlay_toggle_action_fires_once or reset_layout_action_fires_once or smlm_preflight_fixit_card_wiring or smlm_plugin_dropdown_hides_internal_profiles" \
+            --junitxml=artifacts/junit-gui-ux-state.xml \
+            --log-file=artifacts/pytest-gui-ux-state.log
       - name: GUI UX execution gate (no all-skipped pass)
         run: python scripts/check_junit_executed.py artifacts/junit-gui-ux-state.xml --min-executed 1
       - name: Upload GUI UX artifacts
@@ -272,9 +267,9 @@ jobs:
         run: >
           python -m pytest
           tests/performance/test_perf.py
-          tests/unit/ui_qt/test_bcontrast_performance.py::TestDisplayMappingPerformance::test_display_mapping_creation
-          tests/unit/ui_qt/test_bcontrast_performance.py::TestDisplayMappingPerformance::test_display_mapping_update
-          tests/integration/test_integration_large_stacks.py::TestPerformanceAgainstSLO
+          tests/unit/ui_qt/test_bcontrast_performance_split1.py::TestDisplayMappingPerformance::test_display_mapping_creation
+          tests/unit/ui_qt/test_bcontrast_performance_split1.py::TestDisplayMappingPerformance::test_display_mapping_update
+          tests/integration/test_integration_large_stacks_split1.py::TestPerformanceAgainstSLO
           --benchmark-json=artifacts/benchmark-gate.json
           --junitxml=artifacts/junit-performance-gate.xml
           --log-file=artifacts/pytest-performance-gate.log
@@ -302,7 +297,7 @@ jobs:
   ci-summary:
     name: CI Summary Artifact
     runs-on: ubuntu-22.04
-    needs: [test-gui, test-gui-ux-state, test-performance-gate]
+    needs: [test-gui, test-napari-plugin, test-gui-ux-state, test-performance-gate]
     if: always()
     steps:
       - uses: actions/checkout@v4

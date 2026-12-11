@@ -153,7 +153,7 @@ def main() -> int:
                 unresolved.append((str(path), imported))
 
     if self_imports or unresolved:
-        print("❌ Import integrity check failed.")
+        print("Import integrity check failed.")
         if self_imports:
             print("\nSelf-imports:")
             for file_path, imported in self_imports:
@@ -164,7 +164,7 @@ def main() -> int:
                 print(f"  - {file_path} -> {imported}")
         return 1
 
-    print("✅ Import integrity passed.")
+    print("Import integrity passed.")
     return 0
 
 

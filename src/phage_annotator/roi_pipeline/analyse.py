@@ -495,7 +495,11 @@ def plot_system(sysd: dict, boot: dict, path: str, t_dead: float) -> None:
     ax2.set_xscale("log"); ax2.set_yscale("log")
     if f.get("ok"):
         ci = {k: KF.ci_from_samples(boot[k]) for k in ("kon", "koff", "KD")} if boot else {}
-        txt = (f"global Eq. 4.39 fit (C = {PHAGE_FRACTION:g}·[Ab]); dead time per experiment: {", ".join(f"{g}: {v / 60:.0f} min" for g, v in f["t_dead"].items())}\n"
+        dead_time_text = ", ".join(
+            f"{group}: {minutes / 60:.0f} min"
+            for group, minutes in f["t_dead"].items()
+        )
+        txt = (f"global Eq. 4.39 fit (C = {PHAGE_FRACTION:g}·[Ab]); dead time per experiment: {dead_time_text}\n"
                f"kon = {f['kon']:.3g} M⁻¹s⁻¹  [{ci.get('kon', (np.nan, np.nan))[0]:.2g}, {ci.get('kon', (np.nan, np.nan))[1]:.2g}]\n"
                f"koff = {f['koff']:.3g} s⁻¹  [{ci.get('koff', (np.nan, np.nan))[0]:.2g}, {ci.get('koff', (np.nan, np.nan))[1]:.2g}]\n"
                f"KD = {KF.fmt_molar(f['KD'])}  [{KF.fmt_molar(ci.get('KD', (np.nan,) * 2)[0])}, {KF.fmt_molar(ci.get('KD', (np.nan,) * 2)[1])}]  (95% bootstrap CI)\n"

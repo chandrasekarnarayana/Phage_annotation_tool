@@ -178,9 +178,9 @@ def _build_fiji_command(
             part.format(
                 fiji_executable=str(config.fiji_executable),
                 macro_path=str(config.macro_path),
-                input_tif=str(input_tif),
-                output_csv=str(output_csv),
-                params_json=str(params_json),
+                input_tif=input_tif.as_posix(),
+                output_csv=output_csv.as_posix(),
+                params_json=params_json.as_posix(),
                 plugin_id=str(config.plugin_id),
                 plugin_jar_path=str(config.plugin_jar_path or config.thunderstorm_jar_path),
                 thunderstorm_jar_path=str(config.thunderstorm_jar_path))

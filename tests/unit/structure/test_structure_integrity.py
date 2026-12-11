@@ -90,6 +90,18 @@ def test_root_cleanliness_script_passes() -> None:
     assert result.returncode == 0, result.stdout + result.stderr
 
 
+def test_root_cleanliness_script_works_without_git(tmp_path: Path) -> None:
+    """Container source copies without Git metadata should still be checked."""
+    result = subprocess.run(
+        [sys.executable, str(REPO_ROOT / "scripts" / "check_root_cleanliness.py")],
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
+
+
 def test_source_quality_script_passes() -> None:
     """Python files should keep docstrings and report modularity pressure."""
     result = _run_script("check_source_quality.py")

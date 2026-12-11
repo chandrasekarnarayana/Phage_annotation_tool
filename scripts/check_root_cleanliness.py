@@ -27,10 +27,13 @@ ALLOWED_ROOT_DIRS = {
     ".pytest_cache",
     ".ruff_cache",
     ".venv-phage",
+    "artifacts",
+    "build",
     "data",
     "dist",
     "docs",
     "external_plugins",
+    "napari-phage-annotator",
     "packaging",
     "project",
     "scripts",
@@ -41,6 +44,8 @@ ALLOWED_ROOT_DIRS = {
 
 def _tracked_root_files() -> list[str]:
     """Handle the tracked root files helper flow."""
+    if not (ROOT / ".git").exists():
+        return []
     result = subprocess.run(
         ["git", "ls-files"],
         cwd=ROOT,

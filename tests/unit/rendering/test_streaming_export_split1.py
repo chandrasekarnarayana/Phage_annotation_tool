@@ -90,6 +90,7 @@ class TestStreamingExportWriter(unittest.TestCase):
             # but can test through subclass
             writer = TiffStreamWriter(path, (256, 256))
             self.assertIsNotNone(writer)
+            writer.finalize()
 
     def test_writer_chunks_written_property(self):
         """Test chunks_written property tracking."""
@@ -102,6 +103,7 @@ class TestStreamingExportWriter(unittest.TestCase):
             chunk = np.zeros((256, 256, 4), dtype=np.uint8)
             writer.write_chunk(chunk, (0, 0))
             self.assertEqual(writer.chunks_written, 1)
+            writer.finalize()
 
 class TestTiffStreamWriter(unittest.TestCase):
     """Tests for TIFF-specific streaming writer."""
@@ -114,6 +116,7 @@ class TestTiffStreamWriter(unittest.TestCase):
             self.assertEqual(writer.path, str(path))
             self.assertEqual(writer.image_shape, (256, 256))
             self.assertEqual(writer.chunks_written, 0)
+            writer.finalize()
 
     def test_tiff_writer_write_chunk(self):
         """Test writing a chunk to TIFF."""
@@ -126,6 +129,7 @@ class TestTiffStreamWriter(unittest.TestCase):
             writer.write_chunk(chunk, (0, 0))
             
             self.assertEqual(writer.chunks_written, 1)
+            writer.finalize()
 
     def test_tiff_writer_finalize(self):
         """Test finalizing TIFF writer."""
@@ -219,6 +223,7 @@ class TestCreateStreamingWriter(unittest.TestCase):
             path = pathlib.Path(tmpdir) / "test.tif"
             writer = create_streaming_writer("tiff", path, (256, 256))
             self.assertIsInstance(writer, TiffStreamWriter)
+            writer.finalize()
 
     def test_create_png_writer(self):
         """Test creating PNG streaming writer."""
@@ -238,6 +243,8 @@ class TestCreateStreamingWriter(unittest.TestCase):
             
             self.assertIsInstance(writer1, TiffStreamWriter)
             self.assertIsInstance(writer2, TiffStreamWriter)
+            writer1.finalize()
+            writer2.finalize()
 
     def test_create_writer_unsupported_format(self):
         """Test creating writer with unsupported format raises error."""

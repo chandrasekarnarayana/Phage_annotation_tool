@@ -18,7 +18,7 @@ for p in (HERE.parent / "src", HERE.parents[1] / "src"):
 
 
 @pytest.fixture
-def viewer():
+def viewer(qapp):
     import napari
 
     v = napari.Viewer(show=False)
