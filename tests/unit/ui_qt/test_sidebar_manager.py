@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
-from phage_annotator.ui_qt.utils.sidebar_manager import SidebarLayoutConfig, SidebarManager
+from phage_annotator.ui_qt.utils.sidebar_manager import (
+    SidebarLayoutConfig,
+    SidebarManager,
+)
 
 
 def test_dock_sizes_expanded_sidebar_and_annotations() -> None:

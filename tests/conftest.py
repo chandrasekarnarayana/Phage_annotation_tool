@@ -12,8 +12,8 @@ from __future__ import annotations
 import os
 import re
 import sys
+from functools import cache
 from importlib.util import find_spec
-from functools import lru_cache
 from pathlib import Path
 
 import matplotlib
@@ -57,7 +57,7 @@ def _is_gui_requested(config: pytest.Config) -> bool:
     return bool(GUI_WORD_RE.search(marker_expr))
 
 
-@lru_cache(maxsize=None)
+@cache
 def _is_gui_test_file(path_str: str) -> bool:
     """Return True when a test module depends on Qt/GUI runtime."""
     path = Path(path_str)

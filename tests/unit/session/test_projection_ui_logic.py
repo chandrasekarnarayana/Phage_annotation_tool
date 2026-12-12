@@ -5,7 +5,13 @@ instantiating full Qt widgets, which can be problematic in headless environments
 GUI functionality is tested via manual testing and integration tests.
 """
 
-from phage_annotator.session.modality import ModalityDisplaySettings, ModalitySpec, ProjectionType
+from __future__ import annotations
+
+from phage_annotator.session.modality import (
+    ModalityDisplaySettings,
+    ModalitySpec,
+    ProjectionType,
+)
 
 RESERVED_MODALITY_NAMES = {"frame", "mean", "std", "support", "raw"}
 
@@ -72,7 +78,12 @@ class TestProjectionSelectorLogic:
 class TestRenameModalityDialogLogic:
     """Test modality renaming validation logic."""
     
-    def _validate_name(self, name: str, reserved: set = None, existing: set = None) -> str:
+    def _validate_name(
+        self,
+        name: str,
+        reserved: set[str] | None = None,
+        existing: set[str] | None = None,
+    ) -> str:
         """Standalone validation function for testing."""
         reserved = reserved or RESERVED_MODALITY_NAMES
         existing = existing or set()
@@ -182,14 +193,6 @@ class TestModalityRenameWorkflow:
         # new is duplicate
         assert new in existing
     
-    def test_rename_preserves_case(self):
-        """Test that rename preserves case of new name."""
-        names = ["Custom", "CAPS", "MixedCase", "snake_case"]
-        for name in names:
-            # Verify we preserve exactly what user typed
-            assert name == name  # Trivial but documents intent
-
-
 class TestModalityProjectionWorkflow:
     """Test modality projection selection workflow."""
     

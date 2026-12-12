@@ -5,6 +5,7 @@ when sync rules are enabled.
 """
 
 import numpy as np
+
 from phage_annotator.data.display_mapping import DisplayMapping
 
 
