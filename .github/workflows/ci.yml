@@ -182,7 +182,7 @@ jobs:
     runs-on: ubuntu-22.04
     timeout-minutes: 45
     env:
-      QT_API: pyqt5
+      QT_API: pyqt6
       QT_QPA_PLATFORM: xcb
       LIBGL_ALWAYS_SOFTWARE: "1"
     steps:
@@ -194,7 +194,7 @@ jobs:
       - name: Install core and plugin test dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install ".[dev,cache]" -e ./napari-phage-annotator
+          python -m pip install ".[dev,cache]" -e "./napari-phage-annotator[testing]"
       - name: Install Xvfb
         run: |
           sudo apt-get update

@@ -32,7 +32,7 @@ dependencies = [
 [project.optional-dependencies]
 ml = ["torch>=2.0", "onnxruntime>=1.17", "timm>=1.0.20"]
 fiji = ["pyimagej>=1.5", "jpype1>=1.5"]
-testing = ["pytest", "pytest-qt", "pyqt5"]
+testing = ["pytest", "pytest-qt", "napari[pyqt6]>=0.5"]
 
 [project.entry-points."napari.manifest"]
 napari-phage-annotator = "napari_phage_annotator:napari.yaml"

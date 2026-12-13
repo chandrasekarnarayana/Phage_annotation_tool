@@ -14,7 +14,8 @@ from pathlib import Path
 
 MAX_TRACKED_BYTES = 20 * 1024 * 1024  # 20 MB
 ALLOWLIST = {
-    # Keep empty by default; add deliberate exceptions only when justified.
+    # This trained model is intentionally shipped with the application.
+    "src/phage_annotator/bundled_models/unet_counter.pt",
 }
 IGNORE_PREFIXES = (
     ".venv/",

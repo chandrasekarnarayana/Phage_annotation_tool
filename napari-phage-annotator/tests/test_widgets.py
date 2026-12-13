@@ -352,9 +352,12 @@ def test_export_standard_formats(viewer, timelapse, tmp_path, monkeypatch):
 
 def test_workbench_builds(viewer, timelapse):
     from napari_phage_annotator import WorkbenchWidget
+    from napari_phage_annotator.widgets.workbench import PANELS
 
     wb = WorkbenchWidget(viewer)
-    assert wb.tabs.count() == 12
+    assert [wb.tabs.tabText(i) for i in range(wb.tabs.count())] == [
+        title for title, _ in PANELS
+    ]
 
 
 # ------------------------------------------------------------ ML backends
