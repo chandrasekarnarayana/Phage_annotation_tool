@@ -79,6 +79,30 @@ def test_predictor_counts_whole_movie_and_roundtrip(tmp_path):
     assert res.roi == (85.0, 75.0, 50.0)
 
 
+def test_3d_predictor_preserves_per_frame_counts_across_tiles():
+    torch = pytest.importorskip("torch")
+    from phage_annotator.unet.model import UNetConfig, UNetCounter, build_unet
+    from phage_annotator.unet.predict import UNetPredictor
+
+    cfg = UNetConfig(mode="3d", features=2)
+    net = build_unet(cfg)
+    with torch.no_grad():
+        for p in net.parameters():
+            p.zero_()
+        net.head.bias.fill_(1.0)
+    model = UNetCounter(config=cfg, state_dict={k: v.clone() for k, v in net.state_dict().items()})
+    pred = UNetPredictor(model, device="cpu", stride=32, roi_radius=35)
+    movie = np.random.default_rng(2).random((20, 96, 96)).astype(np.float32)
+
+    res = pred.count_movie(movie, roi=(48, 48, 35), normalized=True)
+
+    expected = roi_mask((96, 96), *res.roi).sum() / cfg.alpha
+    assert res.count == pytest.approx(expected, rel=1e-4)
+    assert res.count_per_frame.shape == (cfg.frames,)
+    np.testing.assert_allclose(res.count_per_frame, expected, rtol=1e-4)
+    assert res.density.shape == (96, 96)
+
+
 def test_langmuir_global_fit_recovers_constants():
     kon, koff, smax = 2e6, 5e-5, 0.15
     series = []
